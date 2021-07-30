@@ -1,3 +1,2 @@
-Welcome to the LearnWebhookTest. wiki!
-Training for Webhooks
+Welcome to the LearnWebhookTest wiki!
 Testing Webhook
